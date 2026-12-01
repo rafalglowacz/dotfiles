@@ -148,6 +148,7 @@ if status is-interactive
     abbr --command git g_sssa --regex sssa 'stash && git stash apply'
     abbr --command git g_st --regex st status
     abbr --command git g_sw --regex sw switch
+    abbr --command git g_t --regex t tag
 
     abbr -- - 'cd -'
     abbr fxy fx --yaml
