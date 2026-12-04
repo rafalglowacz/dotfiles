@@ -101,8 +101,7 @@ if status is-interactive
     abbr good git bisect good
 
     abbr g git
-    abbr gd git diff -w
-    abbr gds git diff -w --staged
+    abbr gd git diff -w HEAD
     abbr gs git status
     abbr gcav git-commit -a
     abbr gcava git commit -av --amend
