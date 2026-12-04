@@ -203,6 +203,7 @@ if status is-interactive
     bind \cn history-prefix-search-forward
     bind \ee edit_command_buffer
     bind \el lh_run
+    bind space self-insert expand-abbr _drop_set_cursor_space
 
     fish_config theme choose my
 
